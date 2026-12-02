@@ -1,0 +1,173 @@
+{
+  "version": "1.0",
+  "meta": {
+    "title": "〇〇デッキ 解説資料（テンプレート）",
+    "subtitle": "ここにデッキのコンセプトや特徴を1行で入力します",
+    "author": "作成者名",
+    "updatedAt": "2026-12-02",
+    "themeColor": "purple",
+    "oshiCardId": "",
+    "tags": [
+      "#JP",
+      "デッキタイプ",
+      "キーカード"
+    ],
+    "overview": "このデッキの基本戦略・勝ち筋・構築の軸をここに記載してください。上部の「編集モード」からすべてのテキスト・カード画像・盤面配置を自由に書き換えられます。",
+    "strengths": [
+      "強み1：序盤の安定感やエール加速性能など",
+      "強み2：フィニッシュ火力や2面取り性能など"
+    ],
+    "cautions": [
+      "注意点1：弱点・ケアすべき対面やプレイングの注意点",
+      "注意点2：リソース管理で気をつけるポイント"
+    ],
+    "gameplan": [
+      "1ターン目：初動の理想展開",
+      "2ターン目：1st Bloomと中盤の盤面形成",
+      "3ターン目以降：2nd着地とフィニッシュプラン"
+    ]
+  },
+  "cardSections": [
+    {
+      "id": "sec-main",
+      "title": "メインホロメンの性能",
+      "description": "推しホロメンや主力ホロメンの役割を解説します。",
+      "cards": [
+        {
+          "cardId": "",
+          "customImageUrl": "",
+          "name": "推しホロメン名",
+          "category": "推しホロメン",
+          "color": "青",
+          "stat": "LIFE 5",
+          "role": "デッキの核",
+          "abilities": [
+            {
+              "type": "推しスキル",
+              "name": "スキル名",
+              "text": "スキルの効果や使いどころを記入します。"
+            },
+            {
+              "type": "SP推しスキル",
+              "name": "SPスキル名",
+              "text": "ゲーム中1回の強力な効果と発動タイミングを記入します。"
+            }
+          ],
+          "note": "採用理由やワンポイント解説を記入します。"
+        },
+        {
+          "cardId": "",
+          "customImageUrl": "",
+          "name": "主力2ndホロメン名",
+          "category": "2nd ホロメン",
+          "color": "青",
+          "stat": "HP 200",
+          "role": "メインアタッカー",
+          "abilities": [
+            {
+              "type": "ブルームエフェクト",
+              "name": "エフェクト名",
+              "text": "効果内容を入力します。"
+            },
+            {
+              "type": "アーツ",
+              "name": "アーツ名（120）",
+              "text": "打点や追加効果を記入します。"
+            }
+          ],
+          "note": "このカードを活かすコンボや必要エール数をメモします。"
+        }
+      ]
+    },
+    {
+      "id": "sec-sub",
+      "title": "サポート・相方カード",
+      "description": "ドロソ・サーチ・コンボパーツなどの解説枠です。",
+      "cards": [
+        {
+          "cardId": "",
+          "customImageUrl": "",
+          "name": "サポートカード名",
+          "category": "サポート・イベント",
+          "color": "サポート",
+          "stat": "LIMITED",
+          "role": "展開補助",
+          "abilities": [
+            {
+              "type": "効果",
+              "name": "メイン効果",
+              "text": "カードの効果と採用枚数の目安を記入します。"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "id": "turn-1",
+      "label": "Turn 1",
+      "title": "1ターン目：理想の初動盤面",
+      "summary": "1ターン目に目指す配置と優先順位を記入します。",
+      "points": [
+        "センターとバックの優先配置を記入",
+        "マリガン基準やサポートの使い方を記入"
+      ],
+      "counts": {
+        "life": 5,
+        "holopower": 0,
+        "deck": 42,
+        "yellDeck": 19,
+        "archive": 0
+      },
+      "board": {
+        "oshi": {
+          "cardId": "",
+          "name": "推しホロメン",
+          "yells": 0,
+          "stack": 1,
+          "rested": false,
+          "note": ""
+        },
+        "center": {
+          "cardId": "",
+          "name": "Debut センター",
+          "yells": 1,
+          "stack": 1,
+          "rested": false,
+          "note": ""
+        },
+        "collab": null,
+        "archiveTop": null,
+        "back": [
+          {
+            "cardId": "",
+            "name": "バック1",
+            "yells": 0,
+            "stack": 1,
+            "rested": false,
+            "note": ""
+          },
+          {
+            "cardId": "",
+            "name": "バック2",
+            "yells": 0,
+            "stack": 1,
+            "rested": false,
+            "note": ""
+          },
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "deckList": {
+    "oshiCardNumber": "",
+    "mainDeck": [],
+    "yellDeck": [],
+    "note": "「デッキJSON読込」または編集モードからカードを追加してください。"
+  }
+}
